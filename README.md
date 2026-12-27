@@ -1,5 +1,9 @@
 <div align="center">
-
+<p align="center">
+  <img src="./viral-dz/RE_Binder.png" alt="Resident Evil" height="28" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Capcom_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" alt="Capcom" height="32" />
+</p>
+  
 # 🩸 VIRAL // RE_CARDS
 ### Umbrella Collector Binder
 
