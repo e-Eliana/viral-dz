@@ -2,7 +2,7 @@
 
 <!-- Logos Row -->
 <p align="center">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Resident_Evil_%282026%29_Logo.png/1280px-Resident_Evil_%282026%29_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Resident Evil" height="46" />
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Resident_Evil_%282026%29_Logo.png/1280px-Resident_Evil_%282026%29_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Resident Evil" height="32" />
   &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
   <img src="https://logos-world.net/wp-content/uploads/2023/01/Umbrella-Emblem.png" alt="Umbrella Corporation" height="52" />
   &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
