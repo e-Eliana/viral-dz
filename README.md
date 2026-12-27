@@ -1,52 +1,93 @@
-# VIRAL // RE_CARDS
+<div align="center">
 
-**Umbrella Collector Binder** — a standalone Resident Evil-inspired trading card collection tracker.
+<!-- Logos Row -->
+<p align="center">
+  <img src="./assets/resident-evil-logo.png" alt="Resident Evil" height="46" />
+  &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
+  <img src="https://logos-world.net/wp-content/uploads/2023/01/Umbrella-Emblem.png" alt="Umbrella Corporation" height="52" />
+  &nbsp;&nbsp;&nbsp;•&nbsp;&nbsp;&nbsp;
+  <img src="./assets/capcom-logo.png" alt="Capcom" height="32" />
+</p>
 
-VIRAL // RE_CARDS is a browser-based binder for cataloguing a 52-card collection, tracking duplicates, and inspecting card artwork in a dedicated dossier view.
+# 🩸 VIRAL // RE_CARDS
+### Umbrella Collector Binder
 
-## Features
+*A standalone, Resident Evil–inspired trading card collection tracker built to run right in your browser.*
 
-- **52-card collection** with character and B.O.W. dossiers.
-- **Collection tracking**: mark cards as missing, owned, or extras by adjusting copy counts.
-- **Booster pack tracker** for recording packs in your stash.
-- **Search and sorting** to find cards by number or character.
-- **Collection filters**: All, Owned, Missing, and Extras.
-- **Card inspection modal** with enlarged artwork and previous/next navigation.
-- **English and Spanish interface**.
-- **Backup and restore** through the built-in Copy Code and Import Code controls.
-- **Responsive layout** for desktop and smaller screens.
-- **Standalone HTML**: no build step, package installation, or external JavaScript framework required.
+<p align="center">
+  <img src="https://img.shields.io/badge/CARDS-52%20DOSSIERS-D91622?style=for-the-badge&labelColor=0D0F14" alt="52 Cards" />
+  <img src="https://img.shields.io/badge/FORMAT-STANDALONE%20HTML-181B22?style=for-the-badge&labelColor=0D0F14" alt="Standalone HTML" />
+  <img src="https://img.shields.io/badge/LANGUAGES-EN%20%2F%20ES-D91622?style=for-the-badge&labelColor=0D0F14" alt="English and Spanish" />
+  <img src="https://img.shields.io/badge/STORAGE-LOCAL%20%2B%20SYNC%20CODE-181B22?style=for-the-badge&labelColor=0D0F14" alt="Local Storage" />
+</p>
 
-## Run locally
+</div>
 
-1. Download or clone this repository.
-2. Open `RE_Binder.html` in a modern browser.
-3. Start tracking your collection.
+---
 
-You can also use GitHub Pages to publish the HTML file as a static site.
+## ✨ Overview
 
-## Collection data
+**VIRAL // RE_CARDS** is a lightweight, browser-based collector binder designed for cataloguing a **52-card Resident Evil collection**, tracking missing pieces and tradeable duplicates, and inspecting card artwork in a dedicated dossier view — all inside a single HTML file.
 
-Collection progress and the selected language are stored in the browser's local storage. This means the data is local to the browser and device being used; it is not automatically synchronized between devices.
+---
 
-Use **Copy Code** to export a backup of your collection. Use **Import Code** to restore a previously copied backup.
+## 🗂️ Features
 
-## Project structure
+| Category | What's Included |
+| :--- | :--- |
+| 🃏 **52-Card Catalogue** | Full set of character and B.O.W. dossiers with lore snippets and numbering (`#001`–`#052`). |
+| 📊 **Collection Tracker** | Track **Missing**, **Owned**, and **Extras** by adjusting copy counts per card, plus a live completion bar. |
+| 📦 **Booster Pack Stash** | Dedicated counter to keep track of sealed Umbrella Trading Card Packs. |
+| 🔍 **Search, Filter & Sort** | Filter by *All*, *Owned*, *Missing*, or *Extras*, and search/sort by card number or character name. |
+| 🔎 **Dossier Inspection Modal** | Enlarged card artwork with previous/next navigation and quick copy controls. |
+| 🌐 **Bilingual UI** | Instant **English / Spanish** toggle directly from the top bar. |
+| 💾 **Sync & Backup** | Export or restore your progress anytime using the built-in **Copy Code** and **Import Code** tools. |
+| ⚡ **Zero Dependencies** | 100% standalone HTML — responsive on desktop & mobile, with no build step, npm installs, or external frameworks. |
+
+---
+
+## 💾 Collection Data & Backup
+
+<details>
+<summary><b>How progress is saved (click to expand)</b></summary>
+<br />
+
+- Collection progress and language preference are stored locally in your browser's **`localStorage`**.
+- Because storage is local to each browser/device, progress does **not** sync automatically across devices.
+- Click **Copy Code** to export a backup string of your collection, and **Import Code** on another browser or device to restore it.
+
+</details>
+
+---
+
+## 📁 Project Structure
 
 ```text
 viral-dz/
+├── assets/
+│   ├── capcom-logo.png
+│   └── resident-evil-logo.png
 ├── README.md
 └── RE_Binder.html
 ```
 
-## Artwork and intellectual property
+---
 
-The card artwork is embedded in `RE_Binder.html` as WebP data URLs so the binder can run as a standalone file.
+## ⚖️ Credits, Artwork & Intellectual Property
 
-Embedding images as Base64 is a packaging method, **not encryption or copy protection**. Anyone with access to the public HTML can technically extract the embedded image data. Browser-side measures such as disabling right-click cannot prevent screenshots, developer-tools access, or extraction from the page source.
+> [!NOTE]
+> **Mod Authorship Clarification:** This repository **only** covers the standalone HTML web binder (`RE_Binder.html`) created as a companion collection tracker. **The in-game DayZ trading cards mod, its 3D assets, and the card artwork were NOT created by the author of this repository** and belong to their respective mod creator.
 
-Resident Evil and related names, characters, and marks belong to their respective rights holders. This is an unofficial fan-made project and is not affiliated with or endorsed by Capcom.
+- **Standalone Packaging:** Card artwork is embedded inside `RE_Binder.html` as WebP Base64 data URLs solely so the binder works offline as a single file. Base64 embedding is a packaging method — not encryption or copy protection.
+- **Trademarks & Copyright:** **Resident Evil™**, **Umbrella Corporation**, and all related characters, names, and logos are trademarks and copyrights of **CAPCOM CO., LTD.** This is an unofficial fan-made companion project and is not affiliated with, sponsored by, or endorsed by Capcom.
 
-## License
+---
 
-No license has been specified for this repository. Unless a license is added, the default copyright rules apply; do not assume the code or artwork is licensed for reuse.
+## 📄 License
+
+No license has been specified for this repository. Unless a license is explicitly added, default copyright rules apply — do not assume the code or embedded artwork is licensed for reuse.
+
+<div align="center">
+  <br />
+  <sub>PROPERTY OF UMBRELLA CORPORATION // COLLECTIBLE DIVISION — UNOFFICIAL FAN COMPANION</sub>
+</div>
