@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="./viral-dz/RE_Binder.png" alt="Resident Evil" height="" />
+  <img src="https://github.com/e-Eliana/viral-dz/blob/main/RE_Binder.png" alt="Resident Evil" height="512" />
 
   
 # 🩸 VIRAL // RE_CARDS
