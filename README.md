@@ -1,11 +1,5 @@
 <div align="center">
 
-<!-- Logos Row -->
-<p align="center">
-  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Resident_Evil_%282026%29_Logo.png/1280px-Resident_Evil_%282026%29_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Resident Evil" height="28" />
-  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Capcom_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" alt="Capcom" height="32" />
-</p>
-
 # 🩸 VIRAL // RE_CARDS
 ### Umbrella Collector Binder
 
@@ -85,6 +79,11 @@ viral-dz/
 No license has been specified for this repository. Unless a license is explicitly added, default copyright rules apply — do not assume the code or embedded artwork is licensed for reuse.
 
 <div align="center">
+  <!-- Logos Row -->
+<p align="center">
+  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Resident_Evil_%282026%29_Logo.png/1280px-Resident_Evil_%282026%29_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" alt="Resident Evil" height="28" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2f/Capcom_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" alt="Capcom" height="32" />
+</p>
   <br />
   <sub>PROPERTY OF UMBRELLA CORPORATION // COLLECTIBLE DIVISION — UNOFFICIAL FAN COMPANION</sub>
 </div>
